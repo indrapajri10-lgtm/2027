@@ -1,0 +1,901 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Happy New Year 2027 Sayangg</title>
+  <!-- PWA Manifest, Icon & Theme Color -->
+  <link rel="manifest" href="./manifest.json" />
+  <link rel="icon" type="image/svg+xml" href="./icon.svg" />
+  <link rel="apple-touch-icon" href="./icon.svg" />
+  <meta name="theme-color" content="#FFE169" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/tone/14.8.49/Tone.js"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&family=Nunito:wght@500;600;700;800&display=swap" rel="stylesheet" />
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            creamLight: '#FFF9D6',
+            butterYellow: '#FFE88A',
+            butterBorder: '#D4B44C',
+            softBorder: '#E8D595',
+            warmBrown: '#5C4018',
+            oliveBrown: '#7B5E2E',
+          },
+          fontFamily: {
+            fredoka: ['Fredoka', 'sans-serif'],
+            nunito: ['Nunito', 'sans-serif'],
+          },
+        },
+      },
+    };
+  </script>
+  <style>
+    body {
+      background-color: #FFFAD6;
+      background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220' viewBox='0 0 220 220'%3E%3Cg opacity='0.65'%3E%3C!-- Cute Cream Bow 1 --%3E%3Cg transform='translate(55, 55) rotate(-14)' fill='%23FFF0B8' stroke='%23EED68A' stroke-width='1.2'%3E%3Cpath d='M0,0 C-18,-20 -36,-10 -28,6 C-22,16 -8,8 0,0 Z'/%3E%3Cpath d='M0,0 C18,-20 36,-10 28,6 C22,16 8,8 0,0 Z'/%3E%3Cpath d='M-2,2 C-8,18 -14,26 -18,32 L-8,28 L-2,14 Z'/%3E%3Cpath d='M2,2 C8,18 14,26 18,32 L8,28 L2,14 Z'/%3E%3Ccircle cx='0' cy='0' r='5' fill='%23FFE89C'/%3E%3C/g%3E%3C!-- Cute Cream Bow 2 --%3E%3Cg transform='translate(170, 155) rotate(12) scale(0.85)' fill='%23FFF0B8' stroke='%23EED68A' stroke-width='1.2'%3E%3Cpath d='M0,0 C-18,-20 -36,-10 -28,6 C-22,16 -8,8 0,0 Z'/%3E%3Cpath d='M0,0 C18,-20 36,-10 28,6 C22,16 8,8 0,0 Z'/%3E%3Cpath d='M-2,2 C-8,18 -14,26 -18,32 L-8,28 L-2,14 Z'/%3E%3Cpath d='M2,2 C8,18 14,26 18,32 L8,28 L2,14 Z'/%3E%3Ccircle cx='0' cy='0' r='5' fill='%23FFE89C'/%3E%3C/g%3E%3C!-- Little Daisy 1 --%3E%3Cg transform='translate(160, 48)'%3E%3Ccircle cx='0' cy='-6' r='4.5' fill='%23FFFFFF'/%3E%3Ccircle cx='6' cy='-2' r='4.5' fill='%23FFFFFF'/%3E%3Ccircle cx='4' cy='5' r='4.5' fill='%23FFFFFF'/%3E%3Ccircle cx='-4' cy='5' r='4.5' fill='%23FFFFFF'/%3E%3Ccircle cx='-6' cy='-2' r='4.5' fill='%23FFFFFF'/%3E%3Ccircle cx='0' cy='0' r='3.5' fill='%23FFD966'/%3E%3C/g%3E%3C!-- Little Daisy 2 --%3E%3Cg transform='translate(52, 168) scale(0.9)'%3E%3Ccircle cx='0' cy='-6' r='4.5' fill='%23FFFFFF'/%3E%3Ccircle cx='6' cy='-2' r='4.5' fill='%23FFFFFF'/%3E%3Ccircle cx='4' cy='5' r='4.5' fill='%23FFFFFF'/%3E%3Ccircle cx='-4' cy='5' r='4.5' fill='%23FFFFFF'/%3E%3Ccircle cx='-6' cy='-2' r='4.5' fill='%23FFFFFF'/%3E%3Ccircle cx='0' cy='0' r='3.5' fill='%23FFD966'/%3E%3C/g%3E%3C!-- Outline Heart 1 --%3E%3Cpath d='M110,96 C105,88 94,90 96,99 C98,106 110,114 110,114 C110,114 122,106 124,99 C126,90 115,88 110,96 Z' fill='none' stroke='%23C9A959' stroke-width='1.5' stroke-opacity='0.55'/%3E%3C!-- Outline Heart 2 --%3E%3Cpath transform='translate(-75, -55) scale(0.7)' d='M110,96 C105,88 94,90 96,99 C98,106 110,114 110,114 C110,114 122,106 124,99 C126,90 115,88 110,96 Z' fill='none' stroke='%23C9A959' stroke-width='1.6' stroke-opacity='0.5'/%3E%3C!-- Sparkle Star --%3E%3Cpath d='M195,95 L198,103 L206,106 L198,109 L195,117 L192,109 L184,106 L192,103 Z' fill='%23F4CE5A' fill-opacity='0.65'/%3E%3C!-- Soft Dots --%3E%3Ccircle cx='24' cy='112' r='3' fill='%23F6DF90'/%3E%3Ccircle cx='120' cy='18' r='2.5' fill='%23F6DF90'/%3E%3Ccircle cx='122' cy='198' r='3' fill='%23F6DF90'/%3E%3Ccircle cx='202' cy='192' r='2.5' fill='%23F6DF90'/%3E%3C/g%3E%3C/svg%3E");
+      background-repeat: repeat;
+      background-size: 220px 220px;
+      font-family: 'Nunito', sans-serif;
+      color: #5C4018;
+      overflow-x: hidden;
+    }
+
+    @keyframes floatSlow {
+      0%, 100% { transform: translateY(0px) rotate(0deg); }
+      50% { transform: translateY(-10px) rotate(3deg); }
+    }
+
+    @keyframes wobble {
+      0%, 100% { transform: rotate(0deg) scale(1); }
+      25% { transform: rotate(-4deg) scale(0.98); }
+      75% { transform: rotate(4deg) scale(0.98); }
+    }
+
+    @keyframes popIn {
+      0% { opacity: 0; transform: scale(0.9) translateY(12px); }
+      100% { opacity: 1; transform: scale(1) translateY(0); }
+    }
+
+    @keyframes fallConfetti {
+      0% { transform: translateY(-10vh) rotate(0deg); opacity: 1; }
+      100% { transform: translateY(110vh) rotate(360deg); opacity: 0.2; }
+    }
+
+    .float-slow { animation: floatSlow 3.5s ease-in-out infinite; }
+    .wobble { animation: wobble 0.35s ease-in-out; }
+    .pop-in { animation: popIn 0.45s cubic-bezier(0.22, 1, 0.36, 1) forwards; }
+  </style>
+</head>
+<body class="min-h-screen flex items-center justify-center p-4 relative select-none">
+
+  <!-- Floating Admin Panel Button -->
+  <button
+    id="admin-toggle"
+    type="button"
+    aria-label="Buka Panel Admin"
+    title="Lihat Semua Jawaban"
+    class="fixed top-4 left-4 z-50 flex items-center gap-1.5 px-3.5 py-2 rounded-full bg-white/85 backdrop-blur-sm border-2 border-softBorder text-warmBrown font-fredoka font-semibold text-xs sm:text-sm shadow-[0_4px_12px_rgba(212,180,76,0.25)] hover:scale-105 active:scale-95 transition-all cursor-pointer"
+  >
+    <span>📋</span>
+    <span class="hidden sm:inline">Admin</span>
+  </button>
+
+  <!-- Floating Music Toggle Button -->
+  <button
+    id="music-toggle"
+    type="button"
+    aria-label="Toggle Musik Romantis"
+    title="Putar / Hentikan Musik"
+    class="fixed top-4 right-4 z-50 flex items-center gap-2 px-3.5 py-2 rounded-full bg-white/85 backdrop-blur-sm border-2 border-butterBorder/70 text-warmBrown font-fredoka font-semibold text-xs sm:text-sm shadow-[0_4px_12px_rgba(212,180,76,0.25)] hover:scale-105 active:scale-95 transition-all cursor-pointer"
+  >
+    <span id="music-icon">🔇</span>
+    <span id="music-label" class="hidden sm:inline">Musik</span>
+  </button>
+
+  <!-- Custom Background Audio (automatically tries 'musik.mp3' from the same folder) -->
+  <audio id="bgAudio" loop preload="auto" src="musik.mp3"></audio>
+
+  <!-- Admin Answers Modal -->
+  <div id="admin-modal" class="hidden fixed inset-0 z-[60] flex items-center justify-center p-4 bg-black/40 backdrop-blur-sm">
+    <div class="w-full max-w-md max-h-[85vh] flex flex-col bg-[#FFFDF2] border-2 border-butterBorder rounded-3xl shadow-2xl overflow-hidden pop-in">
+      <div class="flex items-center justify-between px-5 py-4 bg-butterYellow/60 border-b border-butterBorder/50">
+        <h2 class="font-fredoka font-bold text-lg text-warmBrown flex items-center gap-2">
+          <span>📋</span> Kolom Admin – Semua Jawaban
+        </h2>
+        <button id="admin-close" type="button" class="w-8 h-8 flex items-center justify-center rounded-full bg-white/80 border border-softBorder text-warmBrown font-bold hover:bg-white cursor-pointer">
+          ✕
+        </button>
+      </div>
+      <!-- Custom Music Upload Section inside Admin Panel -->
+      <div class="px-4 py-3 bg-creamLight/70 border-b border-softBorder/70 flex items-center justify-between gap-2">
+        <div class="min-w-0 text-left">
+          <p class="font-fredoka font-semibold text-xs text-warmBrown">🎵 Musik Latar</p>
+          <p id="music-status" class="text-[11px] font-bold text-oliveBrown truncate">Default: musik.mp3 / Piano Romantis</p>
+        </div>
+        <label class="shrink-0 cursor-pointer font-fredoka text-xs font-semibold px-3 py-1.5 rounded-full bg-butterYellow border border-butterBorder text-warmBrown shadow-[0_2px_0_#D4B44C] hover:brightness-105 active:translate-y-0.5 transition">
+          Ganti Musik
+          <input id="music-upload" type="file" accept="audio/*" class="hidden" />
+        </label>
+      </div>
+      <div id="admin-content" class="flex-1 overflow-y-auto p-4 space-y-3 text-left text-xs sm:text-sm font-nunito text-warmBrown"></div>
+      <div class="flex items-center justify-between gap-2 px-4 py-3 bg-white/80 border-t border-softBorder/70">
+        <button id="admin-copy" type="button" class="flex-1 font-fredoka font-semibold text-xs sm:text-sm px-3 py-2 rounded-full bg-butterYellow border border-butterBorder text-warmBrown shadow-[0_3px_0_#D4B44C] hover:brightness-105 active:translate-y-0.5 transition cursor-pointer">
+          Salin Semua Jawaban
+        </button>
+        <button id="admin-clear" type="button" class="font-fredoka font-semibold text-xs sm:text-sm px-3.5 py-2 rounded-full bg-white border border-softBorder text-rose-600 hover:bg-rose-50 transition cursor-pointer">
+          Hapus Data
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Background Floating Hearts & Sparkles -->
+  <div id="floating-bg" class="fixed inset-0 pointer-events-none overflow-hidden z-0"></div>
+  <!-- Confetti Container -->
+  <div id="confetti-container" class="fixed inset-0 pointer-events-none overflow-hidden z-40"></div>
+
+  <!-- Main Card Container -->
+  <main class="relative z-10 w-full max-w-md mx-auto">
+    <div class="p-4 sm:p-6 text-center pop-in">
+
+      <!-- Cute Mascot SVG -->
+      <div class="flex justify-center mb-3">
+        <div id="mascot-wrap" class="w-36 h-36 sm:w-44 sm:h-44 float-slow">
+          <svg id="mascot-svg" viewBox="0 0 200 200" class="w-full h-full drop-shadow-[0_10px_18px_rgba(201,154,46,0.28)]">
+            <defs>
+              <radialGradient id="bodyGrad" cx="45%" cy="35%" r="65%">
+                <stop offset="0%" stop-color="#FFF08A" />
+                <stop offset="65%" stop-color="#FFD447" />
+                <stop offset="100%" stop-color="#F5A623" />
+              </radialGradient>
+              <radialGradient id="headGrad" cx="45%" cy="30%" r="70%">
+                <stop offset="0%" stop-color="#FFF49E" />
+                <stop offset="60%" stop-color="#FFDE59" />
+                <stop offset="100%" stop-color="#F7B131" />
+              </radialGradient>
+            </defs>
+            <!-- Soft Chubby Body -->
+            <ellipse cx="100" cy="142" rx="46" ry="38" fill="url(#bodyGrad)" />
+            <!-- Smooth Rounded Head -->
+            <path d="M56,92 C56,48 144,48 144,92 C144,122 126,132 100,132 C74,132 56,122 56,92 Z" fill="url(#headGrad)" />
+            <!-- Little Yellow Heart on Head -->
+            <path d="M126 52 C123 47, 117 48, 118 53 C119 57, 126 61, 126 61 C126 61, 133 57, 134 53 C135 48, 129 47, 126 52 Z" fill="#FFE873" stroke="#E0A82E" stroke-width="1.5" />
+            <!-- Blushes -->
+            <ellipse cx="70" cy="102" rx="10" ry="5.5" fill="#FF9E9E" opacity="0.45" />
+            <ellipse cx="130" cy="102" rx="10" ry="5.5" fill="#FF9E9E" opacity="0.45" />
+            <!-- Mood: Shy / Default -->
+            <g id="mood-shy">
+              <ellipse cx="80" cy="94" rx="7.5" ry="9" fill="#1E2B1E" />
+              <circle cx="77.5" cy="90" r="2.8" fill="#FFFFFF" />
+              <circle cx="82" cy="97" r="1.2" fill="#8CC68C" opacity="0.8" />
+              <ellipse cx="120" cy="94" rx="7.5" ry="9" fill="#1E2B1E" />
+              <circle cx="117.5" cy="90" r="2.8" fill="#FFFFFF" />
+              <circle cx="122" cy="97" r="1.2" fill="#8CC68C" opacity="0.8" />
+              <path d="M94 111 Q100 114 106 111" fill="none" stroke="#B56E14" stroke-width="2.5" stroke-linecap="round" />
+            </g>
+            <!-- Mood: Sad / Pleading -->
+            <g id="mood-sad" class="hidden">
+              <ellipse cx="80" cy="95" rx="8" ry="9.5" fill="#1E2B1E" />
+              <circle cx="77.5" cy="91" r="3" fill="#FFFFFF" />
+              <ellipse cx="120" cy="95" rx="8" ry="9.5" fill="#1E2B1E" />
+              <circle cx="117.5" cy="91" r="3" fill="#FFFFFF" />
+              <path d="M72 82 Q80 78 87 84" fill="none" stroke="#B56E14" stroke-width="2.5" stroke-linecap="round" />
+              <path d="M113 84 Q120 78 128 82" fill="none" stroke="#B56E14" stroke-width="2.5" stroke-linecap="round" />
+              <path d="M93 114 Q100 109 107 114" fill="none" stroke="#B56E14" stroke-width="2.5" stroke-linecap="round" />
+              <path d="M74 104 Q70 113 74 118 Q78 113 74 104 Z" fill="#7AD7F0" />
+            </g>
+            <!-- Mood: Happy -->
+            <g id="mood-happy" class="hidden">
+              <path d="M72 95 Q80 84 88 95" fill="none" stroke="#3E2A14" stroke-width="4" stroke-linecap="round" />
+              <path d="M112 95 Q120 84 128 95" fill="none" stroke="#3E2A14" stroke-width="4" stroke-linecap="round" />
+              <path d="M89 106 Q100 118 111 106" fill="none" stroke="#B56E14" stroke-width="3.2" stroke-linecap="round" />
+            </g>
+            <!-- Shy Clasped Arms -->
+            <path d="M58,136 C56,120 74,116 92,130 C98,135 98,148 90,152 C74,158 60,150 58,136 Z" fill="url(#bodyGrad)" />
+            <path d="M142,136 C144,120 126,116 108,130 C102,135 102,148 110,152 C126,158 140,150 142,136 Z" fill="url(#bodyGrad)" />
+          </svg>
+        </div>
+      </div>
+
+      <!-- SCREEN 0: WELCOME -->
+      <section id="welcome-screen" class="space-y-4">
+        <span class="inline-block px-3 py-1 rounded-full bg-butterYellow/70 border border-butterBorder/60 font-fredoka text-xs font-semibold text-warmBrown">
+          ✨ Edisi Spesial 2027 ✨
+        </span>
+        <h1 class="font-fredoka text-2xl sm:text-3xl font-bold text-warmBrown leading-snug">
+          selamat datang sayang di 2027, mari kita mulai ya
+        </h1>
+        <p class="text-sm text-oliveBrown font-semibold">
+          Ada sedikit kejutan kecil & beberapa pertanyaan manis buat kamu 💛
+        </p>
+        <div class="pt-2">
+          <button id="btn-start" type="button" class="font-fredoka font-bold text-base sm:text-lg px-8 py-3 rounded-full bg-butterYellow border-2 border-butterBorder text-warmBrown shadow-[0_5px_0_#D4B44C] hover:brightness-105 active:translate-y-1 active:shadow-[0_2px_0_#D4B44C] transition cursor-pointer">
+            Mulai ✨
+          </button>
+        </div>
+      </section>
+
+      <!-- SCREEN 1: QUESTION 1 -->
+      <section id="question-screen" class="hidden space-y-4">
+        <h1 class="font-fredoka text-xl sm:text-2xl font-bold text-warmBrown leading-snug">
+          apakah sayang mau berjalan bareng di 2027 ini??
+        </h1>
+        <div class="flex flex-wrap items-center justify-center gap-3 pt-2">
+          <button id="btn-yes" type="button" class="font-fredoka font-bold text-sm sm:text-base px-6 py-2.5 rounded-full bg-butterYellow border-2 border-butterBorder text-warmBrown shadow-[0_4px_0_#D4B44C] hover:brightness-105 active:translate-y-0.5 transition-all cursor-pointer">
+            OF COURSEEEE!!
+          </button>
+          <button id="btn-no" type="button" class="font-fredoka font-semibold text-sm sm:text-base px-5 py-2.5 rounded-full bg-white border-2 border-softBorder text-oliveBrown shadow-[0_4px_0_#E8D595] hover:bg-creamLight/40 transition-all cursor-pointer">
+            hmm pikir-pikir dulu
+          </button>
+        </div>
+        <p id="plead-msg" class="text-xs sm:text-sm font-bold text-rose-600 min-h-[1.5rem]"></p>
+      </section>
+
+      <!-- SCREEN 2: QUESTION 2 -->
+      <section id="question2-screen" class="hidden space-y-4">
+        <h1 class="font-fredoka text-xl sm:text-2xl font-bold text-warmBrown leading-snug">
+          apakah sayang mau susah senang bersama aku??
+        </h1>
+        <div class="flex flex-wrap items-center justify-center gap-3 pt-2">
+          <button id="btn-yes2" type="button" class="font-fredoka font-bold text-sm sm:text-base px-6 py-2.5 rounded-full bg-butterYellow border-2 border-butterBorder text-warmBrown shadow-[0_4px_0_#D4B44C] hover:brightness-105 active:translate-y-0.5 transition-all cursor-pointer">
+            MAUU BANGETT!!
+          </button>
+          <button id="btn-no2" type="button" class="font-fredoka font-semibold text-sm sm:text-base px-5 py-2.5 rounded-full bg-white border-2 border-softBorder text-oliveBrown shadow-[0_4px_0_#E8D595] hover:bg-creamLight/40 transition-all cursor-pointer">
+            hmm gimana yaa
+          </button>
+        </div>
+        <p id="plead-msg2" class="text-xs sm:text-sm font-bold text-rose-600 min-h-[1.5rem]"></p>
+      </section>
+
+      <!-- SCREEN 3: QUESTION 3 -->
+      <section id="question3-screen" class="hidden space-y-4">
+        <h1 class="font-fredoka text-xl sm:text-2xl font-bold text-warmBrown leading-snug">
+          apakah ayank masih percaya sama aku.?
+        </h1>
+        <div class="flex flex-wrap items-center justify-center gap-3 pt-2">
+          <button id="btn-yes3" type="button" class="font-fredoka font-bold text-sm sm:text-base px-6 py-2.5 rounded-full bg-butterYellow border-2 border-butterBorder text-warmBrown shadow-[0_4px_0_#D4B44C] hover:brightness-105 active:translate-y-0.5 transition-all cursor-pointer">
+            PERCAYA BANGETT!! 💖
+          </button>
+          <button id="btn-no3" type="button" class="font-fredoka font-semibold text-sm sm:text-base px-5 py-2.5 rounded-full bg-white border-2 border-softBorder text-oliveBrown shadow-[0_4px_0_#E8D595] hover:bg-creamLight/40 transition-all cursor-pointer">
+            hmm ragu nih
+          </button>
+        </div>
+        <p id="plead-msg3" class="text-xs sm:text-sm font-bold text-rose-600 min-h-[1.5rem]"></p>
+      </section>
+
+      <!-- SCREEN 4: QUESTION 4 -->
+      <section id="question4-screen" class="hidden space-y-4">
+        <h1 class="font-fredoka text-xl sm:text-2xl font-bold text-warmBrown leading-snug">
+          Sayanggg, tahun 2027 udah di depan mata nih, kamu masih mau kan jadi partner hidupku yang paling gemesin?
+        </h1>
+        <div class="flex flex-wrap items-center justify-center gap-3 pt-2">
+          <button id="btn-yes4" type="button" class="font-fredoka font-bold text-sm sm:text-base px-6 py-2.5 rounded-full bg-butterYellow border-2 border-butterBorder text-warmBrown shadow-[0_4px_0_#D4B44C] hover:brightness-105 active:translate-y-0.5 transition-all cursor-pointer">
+            MAUUU BANGETT!! 🥰
+          </button>
+          <button id="btn-no4" type="button" class="font-fredoka font-semibold text-sm sm:text-base px-5 py-2.5 rounded-full bg-white border-2 border-softBorder text-oliveBrown shadow-[0_4px_0_#E8D595] hover:bg-creamLight/40 transition-all cursor-pointer">
+            hmm mikir dulu yaa
+          </button>
+        </div>
+        <p id="plead-msg4" class="text-xs sm:text-sm font-bold text-rose-600 min-h-[1.5rem]"></p>
+      </section>
+
+      <!-- SCREEN 5: QUESTION 5 -->
+      <section id="question5-screen" class="hidden space-y-4">
+        <h1 class="font-fredoka text-xl sm:text-2xl font-bold text-warmBrown leading-snug">
+          Boleh nggak aku pesan satu hal buat tahun 2027? Aku cuma mau kamu terus ada di sampingku, deal?
+        </h1>
+        <div class="flex flex-wrap items-center justify-center gap-3 pt-2">
+          <button id="btn-yes5" type="button" class="font-fredoka font-bold text-sm sm:text-base px-6 py-2.5 rounded-full bg-butterYellow border-2 border-butterBorder text-warmBrown shadow-[0_4px_0_#D4B44C] hover:brightness-105 active:translate-y-0.5 transition-all cursor-pointer">
+            DEALLL BANGETT!! 🤝💖
+          </button>
+          <button id="btn-no5" type="button" class="font-fredoka font-semibold text-sm sm:text-base px-5 py-2.5 rounded-full bg-white border-2 border-softBorder text-oliveBrown shadow-[0_4px_0_#E8D595] hover:bg-creamLight/40 transition-all cursor-pointer">
+            hmm pikir-pikir dulu
+          </button>
+        </div>
+        <p id="plead-msg5" class="text-xs sm:text-sm font-bold text-rose-600 min-h-[1.5rem]"></p>
+      </section>
+
+      <!-- SCREEN 6: QUESTION 6 -->
+      <section id="question6-screen" class="hidden space-y-4">
+        <h1 class="font-fredoka text-xl sm:text-2xl font-bold text-warmBrown leading-snug">
+          Tahun baru memang bakal seru, tapi kamu yakin nggak bakal kangen sama manja-manjaku di tahun 2027 nanti?
+        </h1>
+        <div class="flex flex-wrap items-center justify-center gap-3 pt-2">
+          <button id="btn-yes6" type="button" class="font-fredoka font-bold text-sm sm:text-base px-6 py-2.5 rounded-full bg-butterYellow border-2 border-butterBorder text-warmBrown shadow-[0_4px_0_#D4B44C] hover:brightness-105 active:translate-y-0.5 transition-all cursor-pointer">
+            KANGEN BANGETT!! 🥺💛
+          </button>
+          <button id="btn-no6" type="button" class="font-fredoka font-semibold text-sm sm:text-base px-5 py-2.5 rounded-full bg-white border-2 border-softBorder text-oliveBrown shadow-[0_4px_0_#E8D595] hover:bg-creamLight/40 transition-all cursor-pointer">
+            hmm biasa aja nih
+          </button>
+        </div>
+        <p id="plead-msg6" class="text-xs sm:text-sm font-bold text-rose-600 min-h-[1.5rem]"></p>
+      </section>
+
+      <!-- SCREEN 7: QUESTION 7 (TEXT INPUT) -->
+      <section id="question7-screen" class="hidden space-y-4">
+        <h1 class="font-fredoka text-xl sm:text-2xl font-bold text-warmBrown leading-snug">
+          Di awal tahun 2027 ini, hal pertama yang pengen kamu lakuin bareng aku apa, Sayang?
+        </h1>
+        <textarea id="input-wish" rows="3" placeholder="Tulis jawaban manis kamu di sini ya..." class="w-full rounded-2xl border-2 border-softBorder bg-creamLight/40 p-3 text-sm text-warmBrown font-semibold focus:outline-none focus:border-butterBorder"></textarea>
+        <button id="btn-submit7" type="button" class="font-fredoka font-bold text-sm sm:text-base px-7 py-2.5 rounded-full bg-butterYellow border-2 border-butterBorder text-warmBrown shadow-[0_4px_0_#D4B44C] hover:brightness-105 active:translate-y-0.5 transition cursor-pointer">
+          Kirim Jawaban 💌
+        </button>
+      </section>
+
+      <!-- SCREEN 8: QUESTION 8 -->
+      <section id="question8-screen" class="hidden space-y-4">
+        <h1 class="font-fredoka text-xl sm:text-2xl font-bold text-warmBrown leading-snug">
+          Tahun boleh ganti jadi 2027, tapi perasaan kamu ke aku masih bakal tetap sama atau malah makin sayang nih?
+        </h1>
+        <div class="flex flex-wrap items-center justify-center gap-3 pt-2">
+          <button id="btn-yes8" type="button" class="font-fredoka font-bold text-sm sm:text-base px-6 py-2.5 rounded-full bg-butterYellow border-2 border-butterBorder text-warmBrown shadow-[0_4px_0_#D4B44C] hover:brightness-105 active:translate-y-0.5 transition-all cursor-pointer">
+            MAKIN SAYANGG BANGETT!! 🥰💖
+          </button>
+          <button id="btn-no8" type="button" class="font-fredoka font-semibold text-sm sm:text-base px-5 py-2.5 rounded-full bg-white border-2 border-softBorder text-oliveBrown shadow-[0_4px_0_#E8D595] hover:bg-creamLight/40 transition-all cursor-pointer">
+            hmm tetap sama aja deh
+          </button>
+        </div>
+        <p id="plead-msg8" class="text-xs sm:text-sm font-bold text-rose-600 min-h-[1.5rem]"></p>
+      </section>
+
+      <!-- SCREEN 9: QUESTION 9 (TEXT INPUT) -->
+      <section id="question9-screen" class="hidden space-y-4">
+        <h1 class="font-fredoka text-xl sm:text-2xl font-bold text-warmBrown leading-snug">
+          Kira-kira di tahun 2027 nanti, impian terbesar kita berdua yang mana dulu yang mau kita wujudin?
+        </h1>
+        <textarea id="input-dream" rows="3" placeholder="Tulis impian terbesar kita di sini ya..." class="w-full rounded-2xl border-2 border-softBorder bg-creamLight/40 p-3 text-sm text-warmBrown font-semibold focus:outline-none focus:border-butterBorder"></textarea>
+        <button id="btn-submit9" type="button" class="font-fredoka font-bold text-sm sm:text-base px-7 py-2.5 rounded-full bg-butterYellow border-2 border-butterBorder text-warmBrown shadow-[0_4px_0_#D4B44C] hover:brightness-105 active:translate-y-0.5 transition cursor-pointer">
+          Kirim Impian Kita ✨
+        </button>
+      </section>
+
+      <!-- SCREEN 10: QUESTION 10 -->
+      <section id="question10-screen" class="hidden space-y-4">
+        <h1 class="font-fredoka text-xl sm:text-2xl font-bold text-warmBrown leading-snug">
+          Siap bikin lebih banyak kenangan manis bareng aku di 2027?
+        </h1>
+        <div class="flex flex-col gap-3 pt-2">
+          <button id="btn-yes10a" type="button" class="w-full font-fredoka font-bold text-sm sm:text-base px-6 py-3 rounded-full bg-butterYellow border-2 border-butterBorder text-warmBrown shadow-[0_4px_0_#D4B44C] hover:brightness-105 active:translate-y-0.5 transition cursor-pointer">
+            SIAP BANGETTT!
+          </button>
+          <button id="btn-yes10b" type="button" class="w-full font-fredoka font-bold text-sm sm:text-base px-6 py-3 rounded-full bg-white border-2 border-butterBorder text-warmBrown shadow-[0_4px_0_#D4B44C] hover:bg-creamLight/50 active:translate-y-0.5 transition cursor-pointer">
+            Nggak ada pilihan lain selain SIAP!
+          </button>
+        </div>
+      </section>
+
+      <!-- SCREEN 11: CELEBRATION (PHOTO STORIES FIRST, THEN ROMANTIC LETTER) -->
+      <section id="celebration-screen" class="hidden space-y-5">
+        <h1 class="font-fredoka text-2xl sm:text-3xl font-bold text-warmBrown">
+          Yeayyy! Happy New Year 2027 Sayanggg! 🎉💛
+        </h1>
+
+        <!-- Swipeable Photo Story Gallery -->
+        <div class="bg-creamLight/70 border-2 border-softBorder rounded-2xl p-3 space-y-2.5 text-left">
+          <div class="flex items-center justify-between">
+            <span class="font-fredoka font-bold text-sm text-warmBrown">📸 Kenangan Kita</span>
+            <label class="cursor-pointer font-fredoka text-xs font-semibold px-3 py-1 rounded-full bg-butterYellow border border-butterBorder text-warmBrown hover:brightness-105 transition">
+              + Tambah Foto
+              <input id="story-upload" type="file" accept="image/*" multiple class="hidden" />
+            </label>
+          </div>
+          <!-- Progress Bars -->
+          <div id="story-bars" class="flex gap-1"></div>
+          <!-- Story Viewer -->
+          <div id="story-viewer" class="relative w-full aspect-[4/3] rounded-xl overflow-hidden bg-white border border-softBorder flex items-center justify-center">
+            <img id="story-img" src="https://placehold.co/600x450/FFF4BE/5C4018?text=Kenangan+Kita+%F0%9F%92%9B" alt="Foto Kenangan" class="w-full h-full object-cover" />
+            <div id="story-caption" class="absolute bottom-0 inset-x-0 bg-black/45 backdrop-blur-xs text-white text-xs font-semibold px-3 py-2 text-center">
+              Tambahkan foto kenangan manis kita ya sayang ✨
+            </div>
+            <button id="story-prev" type="button" aria-label="Foto sebelumnya" class="absolute left-2 top-1/2 -translate-y-1/2 w-8 h-8 rounded-full bg-white/80 text-warmBrown font-bold shadow hover:bg-white cursor-pointer">‹</button>
+            <button id="story-next" type="button" aria-label="Foto berikutnya" class="absolute right-2 top-1/2 -translate-y-1/2 w-8 h-8 rounded-full bg-white/80 text-warmBrown font-bold shadow hover:bg-white cursor-pointer">›</button>
+          </div>
+        </div>
+
+        <!-- Romantic Letter (Below Photos) -->
+        <div class="bg-white/90 border-2 border-softBorder rounded-2xl p-4 text-sm text-warmBrown font-semibold leading-relaxed text-left space-y-2">
+          <p>Terima kasih yaa udah mau milih aku lagi di tahun 2027 ini. Aku janji bakal terus ada di samping kamu, nemenin susah senang kamu, dan selalu berusaha bikin kamu bahagia.</p>
+          <p>Sayang jangan banyak pikiran ya, kita akan sama-sama selamanya. Apa pun yang terjadi nanti, kita hadapin bareng-bareng sambil pegangan tangan terus.</p>
+          <p class="font-fredoka font-bold text-center text-base text-warmBrown pt-1">I Love You Always, Sayangg! 💛✨</p>
+        </div>
+
+        <button id="btn-replay" type="button" class="font-fredoka font-semibold text-xs sm:text-sm px-5 py-2 rounded-full bg-white border-2 border-softBorder text-oliveBrown hover:bg-creamLight transition cursor-pointer">
+          Ulangi dari Awal 🔁
+        </button>
+      </section>
+
+    </div>
+  </main>
+
+  <script>
+    // ==================== STATE & STORAGE ====================
+    const STORAGE_KEY = 'hny_2027_answers';
+
+    function loadAnswers() {
+      try {
+        const raw = localStorage.getItem(STORAGE_KEY);
+        return raw ? JSON.parse(raw) : {};
+      } catch (e) {
+        return {};
+      }
+    }
+
+    function saveAnswer(key, label, value) {
+      const data = loadAnswers();
+      data[key] = {
+        label,
+        value,
+        time: new Date().toLocaleString('id-ID')
+      };
+      try {
+        localStorage.setItem(STORAGE_KEY, JSON.stringify(data));
+      } catch (e) {
+        console.warn('Gagal menyimpan jawaban:', e);
+      }
+    }
+
+    // ==================== SCREEN & MASCOT HELPERS ====================
+    const welcomeScreen = document.getElementById('welcome-screen');
+    const questionScreen = document.getElementById('question-screen');
+    const question2Screen = document.getElementById('question2-screen');
+    const question3Screen = document.getElementById('question3-screen');
+    const question4Screen = document.getElementById('question4-screen');
+    const question5Screen = document.getElementById('question5-screen');
+    const question6Screen = document.getElementById('question6-screen');
+    const question7Screen = document.getElementById('question7-screen');
+    const question8Screen = document.getElementById('question8-screen');
+    const question9Screen = document.getElementById('question9-screen');
+    const question10Screen = document.getElementById('question10-screen');
+    const celebrationScreen = document.getElementById('celebration-screen');
+
+    const moodShy = document.getElementById('mood-shy');
+    const moodSad = document.getElementById('mood-sad');
+    const moodHappy = document.getElementById('mood-happy');
+
+    function setMascotMood(mood) {
+      moodShy.classList.toggle('hidden', mood !== 'shy');
+      moodSad.classList.toggle('hidden', mood !== 'sad');
+      moodHappy.classList.toggle('hidden', mood !== 'happy');
+    }
+
+    const pleadMessages = [
+      'knapa kamu gak mau ya? apakah kamu tidak percaya sama aku? 🥺😢',
+      'LAHHH kok mikir-mikir 😭 ayoo dong sayang, masa nggak excited sama aku?!',
+      'plisss sayanggg, aku udah siap banget nih buat kamu 🥺💛',
+      'jangan bikin aku sedih dong sayanggg 😢 pencet yang satunya yaa!'
+    ];
+
+    function setupYesNoStep(yesId, noId, msgId, onYes) {
+      const btnYes = document.getElementById(yesId);
+      const btnNo = document.getElementById(noId);
+      const msgEl = document.getElementById(msgId);
+      let noCount = 0;
+
+      btnNo.addEventListener('click', () => {
+        noCount++;
+        setMascotMood('sad');
+        msgEl.textContent = pleadMessages[(noCount - 1) % pleadMessages.length];
+        btnNo.classList.remove('wobble');
+        void btnNo.offsetWidth;
+        btnNo.classList.add('wobble');
+        const yesScale = Math.min(1 + noCount * 0.12, 1.48);
+        const noScale = Math.max(1 - noCount * 0.08, 0.72);
+        btnYes.style.transform = `scale(${yesScale})`;
+        btnNo.style.transform = `scale(${noScale})`;
+      });
+
+      btnYes.addEventListener('click', () => {
+        onYes(noCount);
+      });
+
+      return function resetStep() {
+        noCount = 0;
+        msgEl.textContent = '';
+        btnYes.style.transform = 'scale(1)';
+        btnNo.style.transform = 'scale(1)';
+      };
+    }
+
+    // ==================== ROMANTIC MUSIC (CUSTOM MP3 + TONE.JS FALLBACK) ====================
+    let musicReady = false;
+    let musicPlaying = false;
+    let musicLoop = null;
+    let useCustomAudio = false;
+    let customAudioUrl = null;
+    const bgAudio = document.getElementById('bgAudio');
+    const musicToggle = document.getElementById('music-toggle');
+    const musicIcon = document.getElementById('music-icon');
+    const musicUpload = document.getElementById('music-upload');
+    const musicStatus = document.getElementById('music-status');
+
+    // Automatically detect if 'musik.mp3' is available in the same folder
+    if (bgAudio) {
+      bgAudio.addEventListener('canplaythrough', () => {
+        if (!customAudioUrl) {
+          useCustomAudio = true;
+          if (musicStatus) musicStatus.textContent = 'File aktif: musik.mp3';
+        }
+      });
+      bgAudio.addEventListener('error', () => {
+        if (!customAudioUrl) {
+          useCustomAudio = false;
+          if (musicStatus) musicStatus.textContent = 'Fallback: Piano Romantis (Tone.js)';
+        }
+      });
+    }
+
+    function initRomanticMusic() {
+      if (musicReady || typeof Tone === 'undefined') return;
+      const reverb = new Tone.Reverb({ decay: 6, wet: 0.55 }).toDestination();
+      const piano = new Tone.PolySynth(Tone.Synth, {
+        oscillator: { type: 'triangle' },
+        envelope: { attack: 0.08, decay: 0.9, sustain: 0.35, release: 2.8 }
+      }).connect(reverb);
+      piano.volume.value = -10;
+
+      const chords = [
+        ['C4', 'E4', 'G4', 'B4', 'D5'],
+        ['A3', 'C4', 'E4', 'G4', 'B4'],
+        ['F3', 'A3', 'C4', 'E4', 'G4'],
+        ['G3', 'B3', 'D4', 'F4', 'A4']
+      ];
+      let idx = 0;
+      musicLoop = new Tone.Loop((time) => {
+        const chord = chords[idx % chords.length];
+        chord.forEach((note, i) => {
+          piano.triggerAttackRelease(note, '2n', time + i * 0.22);
+        });
+        idx++;
+      }, '2m');
+
+      Tone.Transport.bpm.value = 64;
+      musicLoop.start(0);
+      musicReady = true;
+    }
+
+    async function playToneFallback() {
+      if (typeof Tone === 'undefined') return;
+      try {
+        await Tone.start();
+        initRomanticMusic();
+        Tone.Transport.start();
+        musicPlaying = true;
+        musicIcon.textContent = '🎵';
+      } catch (e) {
+        console.warn('Tone.js audio error:', e);
+      }
+    }
+
+    async function toggleMusic(forcePlay = false) {
+      try {
+        if (forcePlay || !musicPlaying) {
+          // Try playing custom audio ('musik.mp3' or uploaded file) first
+          if (bgAudio && (useCustomAudio || customAudioUrl)) {
+            if (typeof Tone !== 'undefined' && Tone.Transport.state === 'started') {
+              Tone.Transport.pause();
+            }
+            await bgAudio.play();
+            musicPlaying = true;
+            musicIcon.textContent = '🎵';
+          } else {
+            // Seamless fallback to Tone.js romantic piano melody
+            await playToneFallback();
+          }
+        } else {
+          if (bgAudio) bgAudio.pause();
+          if (typeof Tone !== 'undefined' && Tone.Transport.state === 'started') {
+            Tone.Transport.pause();
+          }
+          musicPlaying = false;
+          musicIcon.textContent = '🔇';
+        }
+      } catch (e) {
+        console.warn('Custom audio gagal diputar, beralih ke Tone.js:', e);
+        useCustomAudio = false;
+        if (musicStatus && !customAudioUrl) {
+          musicStatus.textContent = 'Fallback: Piano Romantis (Tone.js)';
+        }
+        await playToneFallback();
+      }
+    }
+
+    if (musicUpload) {
+      musicUpload.addEventListener('change', async (e) => {
+        const file = e.target.files && e.target.files[0];
+        if (!file) return;
+        if (customAudioUrl) {
+          URL.revokeObjectURL(customAudioUrl);
+        }
+        customAudioUrl = URL.createObjectURL(file);
+        useCustomAudio = true;
+        bgAudio.src = customAudioUrl;
+        bgAudio.load();
+        if (musicStatus) {
+          musicStatus.textContent = `File aktif: ${file.name}`;
+        }
+        await toggleMusic(true);
+      });
+    }
+
+    musicToggle.addEventListener('click', () => toggleMusic(false));
+
+    // ==================== NAVIGATION FLOW ====================
+    document.getElementById('btn-start').addEventListener('click', () => {
+      toggleMusic(true);
+      welcomeScreen.classList.add('hidden');
+      questionScreen.classList.remove('hidden');
+      setMascotMood('shy');
+    });
+
+    const resetQ1 = setupYesNoStep('btn-yes', 'btn-no', 'plead-msg', (noCount) => {
+      saveAnswer('q1', '1. Berjalan bareng di 2027?', `OF COURSEEEE!! (klik ragu: ${noCount}x)`);
+      questionScreen.classList.add('hidden');
+      question2Screen.classList.remove('hidden');
+      setMascotMood('shy');
+    });
+
+    const resetQ2 = setupYesNoStep('btn-yes2', 'btn-no2', 'plead-msg2', (noCount) => {
+      saveAnswer('q2', '2. Susah senang bersama?', `MAUU BANGETT!! (klik ragu: ${noCount}x)`);
+      question2Screen.classList.add('hidden');
+      question3Screen.classList.remove('hidden');
+      setMascotMood('shy');
+    });
+
+    const resetQ3 = setupYesNoStep('btn-yes3', 'btn-no3', 'plead-msg3', (noCount) => {
+      saveAnswer('q3', '3. Masih percaya sama aku?', `PERCAYA BANGETT!! 💖 (klik ragu: ${noCount}x)`);
+      question3Screen.classList.add('hidden');
+      question4Screen.classList.remove('hidden');
+      setMascotMood('shy');
+    });
+
+    const resetQ4 = setupYesNoStep('btn-yes4', 'btn-no4', 'plead-msg4', (noCount) => {
+      saveAnswer('q4', '4. Masih mau jadi partner hidup gemesin?', `MAUUU BANGETT!! 🥰 (klik ragu: ${noCount}x)`);
+      question4Screen.classList.add('hidden');
+      question5Screen.classList.remove('hidden');
+      setMascotMood('shy');
+    });
+
+    const resetQ5 = setupYesNoStep('btn-yes5', 'btn-no5', 'plead-msg5', (noCount) => {
+      saveAnswer('q5', '5. Pesan 2027: terus di sampingku, deal?', `DEALLL BANGETT!! 🤝💖 (klik ragu: ${noCount}x)`);
+      question5Screen.classList.add('hidden');
+      question6Screen.classList.remove('hidden');
+      setMascotMood('shy');
+    });
+
+    const resetQ6 = setupYesNoStep('btn-yes6', 'btn-no6', 'plead-msg6', (noCount) => {
+      saveAnswer('q6', '6. Bakal kangen manja-manjaku di 2027?', `KANGEN BANGETT!! 🥺💛 (klik ragu: ${noCount}x)`);
+      question6Screen.classList.add('hidden');
+      question7Screen.classList.remove('hidden');
+      setMascotMood('shy');
+    });
+
+    document.getElementById('btn-submit7').addEventListener('click', () => {
+      const wishText = document.getElementById('input-wish').value.trim() || 'Selalu bareng kamu 💕';
+      saveAnswer('q7', '7. Hal pertama yang pengen dilakuin di 2027', wishText);
+      question7Screen.classList.add('hidden');
+      question8Screen.classList.remove('hidden');
+      setMascotMood('shy');
+    });
+
+    const resetQ8 = setupYesNoStep('btn-yes8', 'btn-no8', 'plead-msg8', (noCount) => {
+      saveAnswer('q8', '8. Perasaan tetap sama atau makin sayang?', `MAKIN SAYANGG BANGETT!! 🥰💖 (klik ragu: ${noCount}x)`);
+      question8Screen.classList.add('hidden');
+      question9Screen.classList.remove('hidden');
+      setMascotMood('shy');
+    });
+
+    document.getElementById('btn-submit9').addEventListener('click', () => {
+      const dreamText = document.getElementById('input-dream').value.trim() || 'Hidup bahagia bareng kamu selamanya ✨';
+      saveAnswer('q9', '9. Impian terbesar kita di 2027', dreamText);
+      question9Screen.classList.add('hidden');
+      question10Screen.classList.remove('hidden');
+      setMascotMood('shy');
+    });
+
+    function goToCelebration(choiceText) {
+      saveAnswer('q10', '10. Siap bikin kenangan manis di 2027?', choiceText);
+      question10Screen.classList.add('hidden');
+      celebrationScreen.classList.remove('hidden');
+      setMascotMood('happy');
+      startConfetti();
+    }
+
+    document.getElementById('btn-yes10a').addEventListener('click', () => goToCelebration('SIAP BANGETTT!'));
+    document.getElementById('btn-yes10b').addEventListener('click', () => goToCelebration('Nggak ada pilihan lain selain SIAP!'));
+
+    document.getElementById('btn-replay').addEventListener('click', () => {
+      celebrationScreen.classList.add('hidden');
+      welcomeScreen.classList.remove('hidden');
+      setMascotMood('shy');
+      resetQ1(); resetQ2(); resetQ3(); resetQ4(); resetQ5(); resetQ6(); resetQ8();
+      document.getElementById('input-wish').value = '';
+      document.getElementById('input-dream').value = '';
+    });
+
+    // ==================== FLOATING BACKGROUND & CONFETTI ====================
+    function createFloatingBackground() {
+      const bg = document.getElementById('floating-bg');
+      const icons = ['💛', '✨', '🤍', '♡', '⭐'];
+      for (let i = 0; i < 18; i++) {
+        const el = document.createElement('span');
+        const icon = icons[i % icons.length];
+        el.textContent = icon;
+        el.className = icon === '♡'
+          ? 'absolute opacity-45 float-slow text-oliveBrown font-bold'
+          : 'absolute opacity-60 float-slow';
+        el.style.left = `${Math.random() * 94}%`;
+        el.style.top = `${Math.random() * 94}%`;
+        el.style.fontSize = `${14 + Math.random() * 14}px`;
+        el.style.animationDelay = `${Math.random() * 3}s`;
+        bg.appendChild(el);
+      }
+    }
+
+    function startConfetti() {
+      const container = document.getElementById('confetti-container');
+      const emojis = ['💛', '💖', '✨', '🎉', '🌸'];
+      for (let i = 0; i < 36; i++) {
+        const item = document.createElement('span');
+        item.textContent = emojis[i % emojis.length];
+        item.className = 'absolute text-xl';
+        item.style.left = `${Math.random() * 100}%`;
+        item.style.top = '-5vh';
+        item.style.animation = `fallConfetti ${2.2 + Math.random() * 2}s linear forwards`;
+        item.style.animationDelay = `${Math.random() * 0.8}s`;
+        container.appendChild(item);
+        setTimeout(() => item.remove(), 5000);
+      }
+    }
+
+    // ==================== SWIPEABLE PHOTO STORY GALLERY ====================
+    function initStoryGallery() {
+      const stories = [
+        { src: 'https://placehold.co/600x450/FFF4BE/5C4018?text=Kenangan+Kita+%F0%9F%92%9B', caption: 'Tambahkan foto kenangan manis kita ya sayang ✨' }
+      ];
+      let current = 0;
+      const imgEl = document.getElementById('story-img');
+      const capEl = document.getElementById('story-caption');
+      const barsEl = document.getElementById('story-bars');
+      const uploadEl = document.getElementById('story-upload');
+      const viewer = document.getElementById('story-viewer');
+
+      function renderStory() {
+        const item = stories[current];
+        imgEl.src = item.src;
+        capEl.textContent = item.caption;
+        barsEl.innerHTML = '';
+        stories.forEach((_, i) => {
+          const bar = document.createElement('div');
+          bar.className = `h-1 flex-1 rounded-full ${i <= current ? 'bg-butterBorder' : 'bg-softBorder/60'}`;
+          barsEl.appendChild(bar);
+        });
+      }
+
+      document.getElementById('story-prev').addEventListener('click', () => {
+        current = (current - 1 + stories.length) % stories.length;
+        renderStory();
+      });
+
+      document.getElementById('story-next').addEventListener('click', () => {
+        current = (current + 1) % stories.length;
+        renderStory();
+      });
+
+      let startX = 0;
+      viewer.addEventListener('touchstart', (e) => { startX = e.touches[0].clientX; });
+      viewer.addEventListener('touchend', (e) => {
+        const diff = e.changedTouches[0].clientX - startX;
+        if (diff > 40) {
+          current = (current - 1 + stories.length) % stories.length;
+          renderStory();
+        } else if (diff < -40) {
+          current = (current + 1) % stories.length;
+          renderStory();
+        }
+      });
+
+      uploadEl.addEventListener('change', (e) => {
+        const files = Array.from(e.target.files || []);
+        if (!files.length) return;
+        files.forEach((file) => {
+          const url = URL.createObjectURL(file);
+          stories.push({ src: url, caption: `Kenangan #${stories.length} 💛` });
+        });
+        current = stories.length - files.length;
+        renderStory();
+      });
+
+      renderStory();
+    }
+
+    // ==================== ADMIN PANEL ====================
+    function initAdminPanel() {
+      const adminToggle = document.getElementById('admin-toggle');
+      const adminModal = document.getElementById('admin-modal');
+      const adminClose = document.getElementById('admin-close');
+      const adminContent = document.getElementById('admin-content');
+      const adminCopy = document.getElementById('admin-copy');
+      const adminClear = document.getElementById('admin-clear');
+
+      function renderAdminAnswers() {
+        const data = loadAnswers();
+        const keys = ['q1', 'q2', 'q3', 'q4', 'q5', 'q6', 'q7', 'q8', 'q9', 'q10'];
+        const answeredKeys = keys.filter((k) => data[k]);
+
+        if (answeredKeys.length === 0) {
+          adminContent.innerHTML = `
+            <div class="text-center py-8 text-oliveBrown/75 font-bold">
+              <p class="text-3xl mb-2">📭</p>
+              <p>Belum ada jawaban yang masuk nih sayang.</p>
+              <p class="text-xs mt-1">Jawaban akan otomatis tersimpan di sini saat pertanyaan dijawab!</p>
+            </div>
+          `;
+          return;
+        }
+
+        adminContent.innerHTML = '';
+        answeredKeys.forEach((k) => {
+          const item = data[k];
+          const card = document.createElement('div');
+          card.className = 'p-3 rounded-2xl bg-white border border-softBorder shadow-sm';
+          card.innerHTML = `
+            <p class="font-fredoka font-semibold text-warmBrown mb-1">${item.label}</p>
+            <p class="font-nunito font-bold text-oliveBrown bg-creamLight/70 px-2.5 py-1.5 rounded-xl break-words">${item.value}</p>
+            <p class="text-[10px] text-oliveBrown/60 mt-1 text-right">${item.time}</p>
+          `;
+          adminContent.appendChild(card);
+        });
+      }
+
+      adminToggle.addEventListener('click', () => {
+        renderAdminAnswers();
+        adminModal.classList.remove('hidden');
+      });
+
+      adminClose.addEventListener('click', () => adminModal.classList.add('hidden'));
+      adminModal.addEventListener('click', (e) => {
+        if (e.target === adminModal) adminModal.classList.add('hidden');
+      });
+
+      adminCopy.addEventListener('click', () => {
+        const data = loadAnswers();
+        const keys = ['q1', 'q2', 'q3', 'q4', 'q5', 'q6', 'q7', 'q8', 'q9', 'q10'];
+        const lines = keys
+          .filter((k) => data[k])
+          .map((k) => `${data[k].label}\nJawaban: ${data[k].value}\n(${data[k].time})`);
+
+        const temp = document.createElement('textarea');
+        temp.value = lines.length ? lines.join('\n\n') : 'Belum ada jawaban.';
+        document.body.appendChild(temp);
+        temp.select();
+        try {
+          document.execCommand('copy');
+          adminCopy.textContent = 'Tersalin! ✅';
+          setTimeout(() => { adminCopy.textContent = 'Salin Semua Jawaban'; }, 1800);
+        } catch (err) {
+          console.warn('Gagal menyalin:', err);
+        }
+        document.body.removeChild(temp);
+      });
+
+      adminClear.addEventListener('click', () => {
+        localStorage.removeItem(STORAGE_KEY);
+        renderAdminAnswers();
+      });
+    }
+
+    window.addEventListener('load', () => {
+      createFloatingBackground();
+      initStoryGallery();
+      initAdminPanel();
+    });
+  </script>
+  <!-- PWA Service Worker Registration -->
+  <script src="./app.js"></script>
+</body>
+</html>
