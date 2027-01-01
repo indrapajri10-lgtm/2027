@@ -1,0 +1,18 @@
+{
+  "name": "Selamat Datang Sayang di 2027",
+  "short_name": "2027 Sayang",
+  "description": "Kartu ucapan dan pertanyaan romantis Tahun Baru 2027",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#FFF9D6",
+  "theme_color": "#FFE169",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
